@@ -213,19 +213,21 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:48px;
 /* PLATFORMS */
 .platforms-light{background:#fff;}
 .platforms-light .lbl{color:#0B66E4;}
-.ptiles{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.ptiles{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;}
 .pt-grp{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0B66E4;margin-bottom:.7rem;}
-.ptile{position:relative;display:flex;flex-direction:column;aspect-ratio:16/10;padding:1.4rem 1.4rem 1.2rem;background:#fff;border:1px solid #E0E0E0;border-radius:0;text-decoration:none;color:#161616;transition:background .12s;}
+.ptile{position:relative;display:flex;flex-direction:column;padding:1rem 1.1rem 1.1rem;background:#fff;border:1px solid #E0E0E0;border-radius:0;text-decoration:none;color:#161616;transition:background .12s;}
 .ptile:hover,.ptile:focus-visible{background:#E8E8E8;outline:none;}
-.pt-text{position:relative;flex:1;}
+.pt-text{position:relative;flex:1;min-height:4.4em;}
 .ptile h3,.ptile p{position:absolute;inset:0 0 auto 0;margin:0;transition:opacity .15s;}
-.ptile h3{font-family:var(--ff-b);font-size:1.05rem;font-weight:400;line-height:1.45;color:#161616;}
-.ptile p{font-size:.92rem;line-height:1.55;color:#525252;opacity:0;}
+.ptile h3{font-family:var(--ff-b);font-size:.95rem;font-weight:400;line-height:1.45;color:#161616;}
+.ptile p{font-size:.85rem;line-height:1.55;color:#525252;opacity:0;}
 .ptile:hover h3,.ptile:focus-visible h3{opacity:0;}
 .ptile:hover p,.ptile:focus-visible p{opacity:1;}
-.pt-foot{display:flex;align-items:flex-end;justify-content:space-between;}
-.pt-ic img{width:56px;height:56px;display:block;object-fit:contain;}
-.pt-sec{grid-column:1/-1;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0B66E4;margin:1.2rem 0 -.2rem;}
+.pt-foot{order:-1;display:flex;align-items:center;justify-content:space-between;margin-bottom:.75rem;}
+.pt-ic{display:flex;align-items:center;gap:.65rem;}
+.pt-ic img{width:40px;height:40px;display:block;object-fit:contain;}
+.pt-name{font-family:var(--ff-b);font-size:1.05rem;font-weight:600;color:#161616;}
+.pt-sec{grid-column:1/-1;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0B66E4;margin:1rem 0 -.25rem;}
 .pt-sec:first-child{margin-top:0;}
 .pt-go{width:24px;height:24px;stroke:#0B66E4;fill:none;stroke-width:1.6;}
 @media (max-width:1150px){.ptiles{grid-template-columns:repeat(2,1fr);}}
@@ -450,44 +452,43 @@ document.addEventListener('click',function(e){
     <h2 class="stitle">Technology built on water science</h2>
     <p class="ssub">Data platforms that turn verified water data into tradeable assets, decision-ready intelligence, engineering models and delivered projects.</p>
     <div class="ptiles">
-      <div class="pt-sec">Water data</div>
+      <div class="pt-sec">Water data and storage</div>
       <a class="ptile" href="https://atlas.bluecredits.org/" target="_blank" rel="noopener">
         <span class="pt-text"><h3>See data center water demand with BlueCredit Atlas</h3>
         <p>Facility water use mapped against basin supply, utilities and watershed stress.</p></span>
-        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/atlas.png" alt="" width="56" height="56" loading="lazy"></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/atlas.png" alt="" width="56" height="56" loading="lazy"><span class="pt-name">Atlas</span></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="ptile" href="https://cloud.bluecredits.org/" target="_blank" rel="noopener">
+        <span class="pt-text"><h3>Keep every project, model and file in BlueCredit Cloud</h3>
+        <p>Projects, models and files in one place, finalized as evidence and carried from app to app into the Marketplace.</p></span>
+        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/cloud.png" alt="" width="56" height="56" loading="lazy"><span class="pt-name">Cloud</span></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
       <div class="pt-sec">Engineering models</div>
       <a class="ptile" href="https://hydro.bluecredits.org/" target="_blank" rel="noopener">
         <span class="pt-text"><h3>Model stormwater, floods and groundwater with BlueCredit Hydro</h3>
         <p>TR-55, SWMM and MODFLOW 6 for any U.S. site, with inputs filled from federal data.</p></span>
-        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/hydro.png" alt="" width="56" height="56" loading="lazy"></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/hydro.png" alt="" width="56" height="56" loading="lazy"><span class="pt-name">Hydro</span></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
       <a class="ptile" href="https://flow.bluecredits.org/" target="_blank" rel="noopener">
         <span class="pt-text"><h3>Design storm drains and water networks with BlueCredit Flow</h3>
         <p>EPA SWMM and EPANET networks, culverts, bridges and dams on one map.</p></span>
-        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/flow.png" alt="" width="56" height="56" loading="lazy"></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/flow.png" alt="" width="56" height="56" loading="lazy"><span class="pt-name">Flow</span></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
       <a class="ptile" href="https://plume.bluecredits.org/" target="_blank" rel="noopener">
         <span class="pt-text"><h3>Trace pollution in air, rivers and groundwater with BlueCredit Plume</h3>
         <p>Air dispersion, river spills, groundwater and coastal plumes, and who they reach.</p></span>
-        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/plume.png" alt="" width="56" height="56" loading="lazy"></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/plume.png" alt="" width="56" height="56" loading="lazy"><span class="pt-name">Plume</span></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
       <div class="pt-sec">Project delivery</div>
       <a class="ptile" href="https://project.bluecredits.org/" target="_blank" rel="noopener">
         <span class="pt-text"><h3>Plan and build funded water projects with BlueCredit Project</h3>
         <p>Inventories, bid quantities, schedules and procedures for stormwater construction, from Flow and Hydro designs.</p></span>
-        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/project.png" alt="" width="56" height="56" loading="lazy"></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/project.png" alt="" width="56" height="56" loading="lazy"><span class="pt-name">Project</span></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
       <a class="ptile" href="https://marketplace.bluecredits.org/" target="_blank" rel="noopener">
         <span class="pt-text"><h3>Trade verified water credits with BlueCredit Marketplace</h3>
         <p>Buy, sell and retire science-based water credits and fund water-positive projects.</p></span>
-        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/marketplace.png" alt="" width="56" height="56" loading="lazy"></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-      <div class="pt-sec">Data storage and management</div>
-      <a class="ptile" href="https://cloud.bluecredits.org/" target="_blank" rel="noopener">
-        <span class="pt-text"><h3>Keep every project, model and file in BlueCredit Cloud</h3>
-        <p>Projects, models and files in one place, finalized as evidence and carried from app to app into the Marketplace.</p></span>
-        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/cloud.png" alt="" width="56" height="56" loading="lazy"></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="pt-foot"><span class="pt-ic"><img src="assets/apps/marketplace.png" alt="" width="56" height="56" loading="lazy"><span class="pt-name">Marketplace</span></span><svg class="pt-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>
   </div>
